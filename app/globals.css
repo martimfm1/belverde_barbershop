@@ -26,3 +26,5 @@
 .contact-card{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
 .contact-card h3{margin:0}.contact-card>a{margin:0}
 @media(max-width:760px){.visit-grid{grid-template-columns:1fr;gap:12px}.contact-card{flex-direction:column;align-items:flex-start}.contact-card>a{margin-top:12px}.service-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.service-group{grid-column:1/-1}.service-details p{font-size:14px}.trust-strip div>span,.trust-strip .stars{font-size:12px}.mobile-booking{bottom:max(12px,env(safe-area-inset-bottom))}.site-footer{padding-bottom:100px}.hero h1{font-size:clamp(52px,14vw,88px)}.section-heading h2{overflow-wrap:anywhere}.hero-actions{gap:16px}.about-copy p,.section-heading>p{font-size:15px}.service-row:hover{padding-inline:0}}
+
+@media(max-width:760px){.site-header{height:auto;min-height:70px;flex-wrap:wrap;row-gap:12px;padding-block:12px}.desktop-nav{display:flex;order:3;flex-basis:100%;justify-content:space-between;gap:12px;font-size:14px}.hero{padding-top:38px}.hero-aside{min-height:260px}}

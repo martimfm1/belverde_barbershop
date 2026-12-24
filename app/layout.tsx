@@ -1,15 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = "https://cortesbelverde.pt";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
   title: { default: "Cortes Belverde — Barbearia de Bairro desde 2005", template: "%s | Cortes Belverde" },
   description: "O corte certo. A barba afiada. Barbearia do Gustavo na Amora, desde 2005. Marca o teu horário por WhatsApp.",
   applicationName: "Cortes Belverde",
-  alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "pt_PT", url: siteUrl, siteName: "Cortes Belverde", title: "Cortes Belverde — O corte certo. A barba afiada.", description: "Barbearia de bairro na Amora, desde 2005." },
+  openGraph: { type: "website", locale: "pt_PT", siteName: "Cortes Belverde", title: "Cortes Belverde — O corte certo. A barba afiada.", description: "Barbearia de bairro na Amora, desde 2005." },
   robots: { index: true, follow: true },
 };
 

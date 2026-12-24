@@ -38,7 +38,7 @@ export default function Home() {
     <section className="visit section-shell" id="visita">
       <div className="section-heading"><div><p className="eyebrow">03 / VISITA</p><h2>Estamos<br/><span>por aqui.</span></h2></div><p>Marca antes de passar para garantires que o Gustavo está disponível para ti.</p></div>
       <div className="visit-grid">
-        <div className="visit-card address-card"><span className="card-kicker">MORADA</span><h3>Praceta dos<br/>Gladíolos, 6</h3><p>2845-486 Amora, Portugal</p><a href={maps} target="_blank" rel="noreferrer">Como chegar <Arrow /></a></div>
+        <div className="visit-card address-card"><span className="card-kicker">MORADA</span><h3>Praceta<br/>Gladíolos, 6</h3><p>2845-486 Amora, Portugal</p><a href={maps} target="_blank" rel="noreferrer">Como chegar <Arrow /></a></div>
         <div className="visit-card hours-card"><span className="card-kicker">HORÁRIO</span><div className="hours-line"><span>Segunda a sábado</span><strong>09:00 — 19:00</strong></div><div className="hours-line"><span>Domingo</span><strong>Encerrado</strong></div><p>Para marcações, contacta-nos por WhatsApp.</p></div>
         <div className="visit-card contact-card"><span className="card-kicker">MARCAÇÃO</span><h3>Falamos<br/>por WhatsApp?</h3><a href={whatsapp} target="_blank" rel="noreferrer">+351 937 069 424 <Arrow /></a></div>
       </div>

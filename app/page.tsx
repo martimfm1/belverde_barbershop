@@ -3,7 +3,7 @@ import ScrollMotion from "@/components/scroll-motion";
 
 const phone = "351937069424";
 const whatsapp = `https://wa.me/${phone}?text=${encodeURIComponent("Olá, Gustavo! Gostava de marcar um corte. Que horários tens disponíveis?")}`;
-const maps = "https://www.google.com/maps/search/?api=1&query=Praceta+Glad%C3%ADolos+6%2C+2845-486+Amora";
+const maps = "https://maps.app.goo.gl/ubFuBNt6YM6kAVBQA?g_st=ic";
 const services = [
   { name: "Tesoura + Máquina", description: "Corte completo com lavagem e finalização.", price: "14 €", group: "Corte" },
   { name: "Degradé", description: "Degradé preciso, com lavagem e finalização.", price: "16 €", group: "Corte" },

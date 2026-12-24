@@ -8,10 +8,11 @@ const services = [
   { name: "Pintura / Pigmentação", description: "Para cabelo ou barba. Ajuda a disfarçar falhas e dar densidade.", price: "10 €", group: "Acabamento" },
 ];
 function Arrow() { return <span aria-hidden="true">↗</span>; }
+function LogoPlaceholder() { return <span className="logo-placeholder" aria-label="Espaço reservado para o logótipo da barbearia"><span>LOGÓTIPO</span></span>; }
 export default function Home() {
   return <main>
     <header className="site-header">
-      <a className="wordmark" href="#inicio" aria-label="Cortes Belverde, início"><span className="wordmark-symbol">CB</span><span className="wordmark-name">CORTES<br/>BELVERDE</span></a>
+      <a className="wordmark" href="#inicio" aria-label="Cortes Belverde, início"><LogoPlaceholder /></a>
       <nav className="desktop-nav" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#barbearia">A barbearia</a><a href="#visita">Localização</a></nav>
       <a className="header-booking" href={whatsapp} target="_blank" rel="noreferrer">Marcar horário <Arrow /></a>
     </header>
@@ -44,7 +45,7 @@ export default function Home() {
       </div>
     </section>
     <section className="closing"><div className="closing-inner"><p className="eyebrow">CORTES BELVERDE · AMORA</p><h2>Até já.</h2><a className="button-light" href={whatsapp} target="_blank" rel="noreferrer">Marcar o meu corte <Arrow /></a></div></section>
-    <footer className="site-footer"><a className="wordmark footer-brand" href="#inicio"><span className="wordmark-symbol">CB</span><span className="wordmark-name">CORTES<br/>BELVERDE</span></a><p>O corte certo. A barba afiada.</p><a href="https://www.instagram.com/cortesbelverde/" target="_blank" rel="noreferrer">Instagram <Arrow /></a><span>© {new Date().getFullYear()} Cortes Belverde</span></footer>
+    <footer className="site-footer"><a className="wordmark footer-brand" href="#inicio" aria-label="Cortes Belverde, início"><LogoPlaceholder /></a><p>O corte certo. A barba afiada.</p><a href="https://www.instagram.com/cortesbelverde/" target="_blank" rel="noreferrer">Instagram <Arrow /></a><span>© {new Date().getFullYear()} Cortes Belverde</span></footer>
     <a className="mobile-booking" href={whatsapp} target="_blank" rel="noreferrer">Marcar pelo WhatsApp <Arrow /></a>
   </main>;
 }

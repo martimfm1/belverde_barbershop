@@ -1,0 +1,17 @@
+import type { MetadataRoute } from "next";
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
+  ? new URL(process.env.NEXT_PUBLIC_SITE_URL)
+  : undefined;
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    ...(siteUrl
+      ? { sitemap: new URL("/sitemap.xml", siteUrl).toString() }
+      : {}),
+  };
+}

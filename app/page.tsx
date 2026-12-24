@@ -2,13 +2,10 @@ const phone = "351937069424";
 const whatsapp = `https://wa.me/${phone}?text=${encodeURIComponent("Olá, Gustavo! Gostava de marcar um corte. Que horários tens disponíveis?")}`;
 
 const services = [
-  { name: "Tesoura + Máquina", detail: "Com lavagem e styling", price: "14€", featured: true },
-  { name: "Corte clássico", detail: "O essencial, feito como deve ser", price: "[PREÇO]" },
-  { name: "Degradé", detail: "Transições limpas e precisas", price: "[PREÇO]" },
-  { name: "Barboterapia", detail: "Ritual tradicional de cuidado", price: "[PREÇO]" },
-  { name: "Toalha quente", detail: "Um momento para abrandar", price: "[PREÇO]" },
-  { name: "Sobrancelhas", detail: "O detalhe que fecha o corte", price: "[PREÇO]" },
-  { name: "Pigmentação", detail: "Acabamento e definição", price: "[PREÇO]" },
+  { category: "CORTES", name: "Tesoura + Máquina", detail: "Corte completo com lavagem e style finalizado.", tags: "LAVAGEM · STYLE", price: "14€", featured: true },
+  { category: "CORTES", name: "Degradé", detail: "Degradé preciso, lavagem e finalização ao detalhe.", tags: "LAVAGEM · STYLE", price: "16€" },
+  { category: "EXTRAS", name: "Barboterapia", detail: "Toalha quente e tratamento de sobrancelha incluídos.", tags: "TOALHA QUENTE · SOBRANCELHA", price: "10€" },
+  { category: "EXTRAS", name: "Pintura / Pigmentação", detail: "Cabelo ou barba — disfarça falhas e dá densidade.", tags: "CABELO OU BARBA", price: "10€" },
 ];
 
 function Arrow() { return <span aria-hidden="true">↗</span>; }
@@ -22,7 +19,7 @@ export default function Home() {
 
     <section className="ticker" aria-label="Especialidades"><div className="ticker-track"><span>CORTES COM CARÁCTER</span><b>✳</b><span>TRADIÇÃO DE BAIRRO</span><b>✳</b><span>DESDE 2005</span><b>✳</b><span>CORTES COM CARÁCTER</span><b>✳</b><span>TRADIÇÃO DE BAIRRO</span><b>✳</b></div></section>
 
-    <section className="services section wrap" id="servicos"><div className="section-head"><div><p className="eyebrow">02 — O QUE FAZEMOS</p><h2>O BOM CORTE<br/><em>FALA POR SI.</em></h2></div><p className="section-intro">Clássico ou com personalidade. Cada corte é tratado com tempo, técnica e olho para o detalhe.</p></div><div className="service-list">{services.map((service, index) => <article className={service.featured ? "service featured" : "service"} key={service.name}><span className="service-no">0{index + 1}</span><div className="service-name"><h3>{service.name}</h3><p>{service.detail}</p></div><span className="service-price">{service.price}</span></article>)}</div><p className="price-note">Os restantes valores estão a ser atualizados. Confirma o preço no momento da marcação.</p><a className="text-link" href={whatsapp} target="_blank" rel="noreferrer">FALAR SOBRE UM SERVIÇO <Arrow/></a></section>
+    <section className="services section wrap" id="servicos"><div className="section-head"><div><p className="eyebrow">02 — O QUE FAZEMOS</p><h2>O BOM CORTE<br/><em>FALA POR SI.</em></h2></div><p className="section-intro">Tudo o que precisas para sair com a cabeça em cima dos ombros — e estilo no fim.</p></div><div className="service-list">{services.map((service, index) => <article className={service.featured ? "service featured" : "service"} key={service.name}><span className="service-no">{service.category}</span><div className="service-name"><h3>{service.name}</h3><p>{service.detail}</p><small>{service.tags}</small></div><span className="service-price">{service.price}</span></article>)}</div><a className="text-link" href={whatsapp} target="_blank" rel="noreferrer">FALAR SOBRE UM SERVIÇO <Arrow/></a></section>
 
     <section className="manifesto" id="historia"><div className="manifesto-inner wrap"><p className="eyebrow">03 — O OFÍCIO</p><div className="manifesto-grid"><h2>MAIS DO QUE<br/>UM CORTE.<br/><em>É NOSSO.</em></h2><div className="manifesto-copy"><span className="big-quote">“</span><p>Há coisas que não precisam de pressa. Uma boa conversa. Uma cadeira de barbeiro. O som da máquina e a atenção de quem sabe o que faz.</p><p>O Gustavo recebe a comunidade da Amora desde 2005. Aqui, cada pessoa entra como cliente e sai com vontade de voltar.</p><div className="signature">Gustavo <span>— barbeiro</span></div></div></div><div className="manifesto-foot"><span>TRABALHO HONESTO. RESULTADOS À ALTURA.</span><span>AMORA · DESDE 2005</span></div></div></section>
 

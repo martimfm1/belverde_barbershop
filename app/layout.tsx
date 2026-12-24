@@ -119,8 +119,7 @@ const structuredData = {
       closes: "19:00",
     },
   ],
-  hasMap:
-    "https://www.google.com/maps/search/?api=1&query=Praceta+Glad%C3%ADolos+6%2C+2845-486+Amora",
+  hasMap: "https://maps.app.goo.gl/ubFuBNt6YM6kAVBQA?g_st=ic",
   sameAs: ["https://www.instagram.com/cortesbelverde/"],
   makesOffer: [
     {

@@ -46,7 +46,33 @@ export default function Home() {
       </div>
     </section>
     <section className="closing"><div className="closing-inner"><h2>Marca o teu corte.</h2><a className="button-light" href={whatsapp} target="_blank" rel="noreferrer">Marcar o meu corte</a></div></section>
-    <footer className="site-footer"><a className="wordmark footer-brand" href="#inicio" aria-label="Cortes Belverde, início"><BrandLogo /></a><a href="https://www.instagram.com/cortesbelverde/" target="_blank" rel="noreferrer">Instagram</a><span>© {new Date().getFullYear()} Cortes Belverde</span></footer>
+    <footer className="site-footer">
+      <div className="footer-main">
+        <div className="footer-identity">
+          <a className="footer-wordmark" href="#inicio" aria-label="Cortes Belverde, início"><span>CORTES</span><strong>BELVERDE<span>.</span></strong></a>
+          <p>O teu lugar para cuidar do cabelo e da barba.</p>
+          <span className="footer-location"><i /> AMORA, PORTUGAL</span>
+        </div>
+        <div className="footer-column">
+          <span className="footer-label">EXPLORAR</span>
+          <a href="#servicos">Serviços e preços</a>
+          <a href="#barbearia">A barbearia</a>
+          <a href="#visita">Localização e horário</a>
+        </div>
+        <div className="footer-column">
+          <span className="footer-label">ENCONTRA-NOS</span>
+          <a href={maps} target="_blank" rel="noreferrer">Praceta Gladíolos, 6<br/>2845-486 Amora</a>
+          <a href="https://www.instagram.com/cortesbelverde/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+        <div className="footer-column footer-contact">
+          <span className="footer-label">MARCAÇÃO</span>
+          <a className="footer-phone" href={whatsapp}>+351 937 069 424</a>
+          <span>Segunda a sábado<br/>09:00 — 19:00</span>
+          <a className="footer-whatsapp" href={whatsapp} target="_blank" rel="noreferrer">Falar pelo WhatsApp</a>
+        </div>
+      </div>
+      <div className="footer-bottom"><span>© {new Date().getFullYear()} Cortes Belverde</span><a href="#inicio">Voltar ao início</a><span>AMORA · PORTUGAL</span></div>
+    </footer>
     <a className="mobile-booking" href={whatsapp} target="_blank" rel="noreferrer">Marcar pelo WhatsApp</a>
   </main>;
 }

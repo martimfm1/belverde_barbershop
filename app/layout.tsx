@@ -12,13 +12,20 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
   ? new URL(process.env.NEXT_PUBLIC_SITE_URL)
   : undefined;
 
+// Use the Vercel deployment origin for social image URLs on previews,
+// without treating that temporary URL as the canonical production domain.
+const metadataBase = siteUrl
+  ?? (process.env.VERCEL_URL
+    ? new URL(`https://${process.env.VERCEL_URL}`)
+    : undefined);
+
 const siteName = "Cortes Belverde";
 const pageTitle = "Cortes Belverde — Barbearia na Amora";
 const pageDescription =
   "Barbearia Cortes Belverde na Amora. Consulta os serviços e preços de cortes de cabelo e barba e marca o teu horário pelo WhatsApp.";
 
 export const metadata: Metadata = {
-  metadataBase: siteUrl,
+  metadataBase,
   title: {
     default: pageTitle,
     template: "%s | Cortes Belverde",
@@ -41,7 +48,7 @@ export const metadata: Metadata = {
     siteName,
     title: pageTitle,
     description: pageDescription,
-    url: siteUrl?.toString(),
+    url: metadataBase?.toString(),
     images: [
       {
         url: "/opengraph-image",

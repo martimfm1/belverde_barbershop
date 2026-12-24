@@ -1,5 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { DM_Sans, Manrope } from "next/font/google";
+
+const bodyFont = DM_Sans({ subsets: ["latin"], variable: "--font-body" });
+const displayFont = Manrope({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
   title: { default: "Cortes Belverde — Barbearia na Amora", template: "%s | Cortes Belverde" },
@@ -24,5 +28,5 @@ const structuredData = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pt-PT"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} /></body></html>;
+  return <html lang="pt-PT"><body className={`${bodyFont.variable} ${displayFont.variable}`}>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} /></body></html>;
 }

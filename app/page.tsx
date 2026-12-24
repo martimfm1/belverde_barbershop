@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ScrollMotion from "@/components/scroll-motion";
+import BookingSimulation from "@/components/booking-simulation";
 
 const phone = "351937069424";
 const whatsapp = `https://wa.me/${phone}?text=${encodeURIComponent("Olá, Gustavo! Gostava de marcar um corte. Que horários tens disponíveis?")}`;
@@ -17,14 +18,14 @@ export default function Home() {
     <header className="site-header" data-reveal="down">
       <a className="wordmark" href="#inicio" aria-label="Cortes Belverde, início"><BrandLogo /></a>
       <nav className="desktop-nav" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#barbearia">A barbearia</a><a href="#visita">Localização</a></nav>
-      <a className="header-booking" href={whatsapp} target="_blank" rel="noreferrer">Marcar horário</a>
+      <a className="header-booking" href={whatsapp} data-booking-trigger>Marcar horário</a>
     </header>
     <section className="hero" id="inicio">
       <div className="hero-main" data-reveal="up">
         <p className="location-label"><span className="status-dot" /> BARBEARIA NA AMORA</p>
         <h1>Cortes<br/>Belverde.</h1>
         <p className="hero-description">Cortes de cabelo e barba na Amora. Marca o teu horário pelo WhatsApp.</p>
-        <div className="hero-actions"><a className="button-primary" href={whatsapp} target="_blank" rel="noreferrer">Marcar pelo WhatsApp</a><a className="text-action" href="#servicos">Ver serviços e preços</a></div>
+        <div className="hero-actions"><a className="button-primary" href={whatsapp} data-booking-trigger>Marcar pelo WhatsApp</a><a className="text-action" href="#servicos">Ver serviços e preços</a></div>
       </div>
       <aside className="hero-aside" data-reveal="up" aria-label="Informações da barbearia">
         <div className="aside-top"><span>AMORA, PORTUGAL</span></div>
@@ -47,7 +48,7 @@ export default function Home() {
         <div className="visit-card contact-card" data-reveal="up"><span className="card-kicker">MARCAÇÃO</span><h3>Falamos<br/>por WhatsApp?</h3><a href={whatsapp} target="_blank" rel="noreferrer">+351 937 069 424</a></div>
       </div>
     </section>
-    <section className="closing"><div className="closing-inner" data-reveal="up"><h2>Marca o teu corte.</h2><a className="button-light" href={whatsapp} target="_blank" rel="noreferrer">Marcar o meu corte</a></div></section>
+    <section className="closing"><div className="closing-inner" data-reveal="up"><h2>Marca o teu corte.</h2><a className="button-light" href={whatsapp} data-booking-trigger>Marcar o meu corte</a></div></section>
     <footer className="site-footer">
       <div className="footer-main" data-reveal="up">
         <div className="footer-identity">
@@ -75,6 +76,7 @@ export default function Home() {
       </div>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} Cortes Belverde</span><a href="#inicio">Voltar ao início</a><span>AMORA · PORTUGAL</span></div>
     </footer>
-    <a className="mobile-booking" href={whatsapp} target="_blank" rel="noreferrer">Marcar pelo WhatsApp</a>
+    <a className="mobile-booking" href={whatsapp} data-booking-trigger>Marcar pelo WhatsApp</a>
+    <BookingSimulation />
   </main>;
 }

@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--ink:#25292d;--muted:#737a80;--paper:#f3f3ef;--white:#fff;--line:#d9dbd7;--lime:#cbf26d;--blue:#80a1cf;--slate:#707782;--display:'Manrope',Arial,sans-serif;--body:'DM Sans',Arial,sans-serif}
+:root{--ink:#25292d;--muted:#737a80;--paper:#f3f3ef;--white:#fff;--line:#d9dbd7;--lime:#cbf26d;--blue:#80a1cf;--slate:#707782;--display:var(--font-display),Arial,sans-serif;--body:var(--font-body),Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #6f8d3c;outline-offset:4px}
 .site-header{height:84px;padding:0 max(5.5vw,24px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.wordmark{display:inline-flex;align-items:center;gap:10px}.wordmark-symbol{font:800 29px/.9 var(--display);letter-spacing:-.12em}.wordmark-name{font:700 8px/1.2 var(--body);letter-spacing:.13em}.desktop-nav{display:flex;align-items:center;gap:36px;font-size:12px;color:#555d63}.desktop-nav a:hover,.site-footer a:hover{color:#718b3f}.header-booking{display:inline-flex;align-items:center;gap:18px;padding:13px 17px;background:var(--lime);font-size:11px;font-weight:700}.header-booking span,.button-primary span,.button-light span{font-size:16px}
 .hero{display:grid;grid-template-columns:1.12fr .88fr;min-height:580px;padding:76px max(8vw,30px) 68px;gap:7vw;align-items:stretch}.hero-main{max-width:650px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.location-label,.eyebrow,.card-kicker{font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--muted)}.location-label{display:flex;align-items:center;gap:9px;margin:0 0 30px}.status-dot{width:7px;height:7px;background:#8da94e;border-radius:50%}.hero h1{margin:0;font:800 clamp(64px,8.3vw,112px)/.99 var(--display);letter-spacing:-.075em}.hero-description{max-width:425px;margin:25px 0 29px;font-size:14px;line-height:1.8;color:#687077}.hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.button-primary,.button-light{min-height:49px;padding:0 19px;display:inline-flex;align-items:center;gap:23px;background:var(--lime);font-size:11px;font-weight:700;transition:transform .2s ease}.button-primary:hover,.button-light:hover{transform:translateY(-2px)}.text-action{font-size:11px;font-weight:600;color:#596168}.text-action span{margin-left:7px}.hero-aside{position:relative;min-height:420px;padding:22px;background:var(--slate);color:var(--white);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.aside-top,.aside-bottom{display:flex;justify-content:space-between;align-items:flex-start;font-size:8px;letter-spacing:.13em;font-weight:600}.aside-monogram{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-55%);font:800 clamp(130px,20vw,250px)/1 var(--display);letter-spacing:-.13em;color:var(--lime)}.aside-monogram span{color:var(--white)}.aside-bottom{align-items:flex-end}.aside-bottom p{margin:0;font:700 17px/1.3 var(--display);letter-spacing:-.03em}.aside-bottom span{align-self:flex-end;font-size:8px}
@@ -15,3 +14,23 @@
 .brand-logo{display:block;width:156px;height:48px;object-fit:contain;object-position:left center}
 .footer-brand .brand-logo{width:156px;height:48px}
 @media(max-width:760px){.brand-logo,.footer-brand .brand-logo{width:122px;height:40px}}
+
+/* Readability and responsive layout */
+.trust-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+.section-heading>p,.service-details p,.address-card p,.hours-line,.hours-line strong,.hours-card>p,.visit-card>a,.site-footer>p,.site-footer>a:not(.wordmark),.site-footer>span,.service-footnote,.text-action,.header-booking,.button-primary,.button-light,.mobile-booking{font-size:14px}
+.location-label,.eyebrow,.card-kicker,.service-group,.aside-top,.aside-bottom span,.trust-strip div>span{font-size:12px;letter-spacing:.07em}
+.hero-description,.about-copy p{font-size:16px}
+.service-row:hover{padding-inline:4px}
+.visit-grid{grid-template-columns:1fr 1.2fr;gap:24px}
+.contact-card{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
+.contact-card h3{margin:0}.contact-card>a{margin:0}
+@media(max-width:760px){.visit-grid{grid-template-columns:1fr;gap:12px}.contact-card{flex-direction:column;align-items:flex-start}.contact-card>a{margin-top:12px}.service-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.service-group{grid-column:1/-1}.service-details p{font-size:14px}.trust-strip div>span,.trust-strip .stars{font-size:12px}.mobile-booking{bottom:max(12px,env(safe-area-inset-bottom))}.site-footer{padding-bottom:100px}.hero h1{font-size:clamp(52px,14vw,88px)}.section-heading h2{overflow-wrap:anywhere}.hero-actions{gap:16px}.about-copy p,.section-heading>p{font-size:15px}.service-row:hover{padding-inline:0}}
+
+@media(max-width:760px){.site-header{height:auto;min-height:70px;flex-wrap:wrap;row-gap:12px;padding-block:12px}.desktop-nav{display:flex;order:3;flex-basis:100%;justify-content:space-between;gap:12px;font-size:14px}.hero{padding-top:38px}.hero-aside{min-height:260px}}
+
+
+/* Consistent button spacing and alignment */
+:root{--button-inline-padding:20px;--button-block-padding:14px;--button-min-height:48px}
+.header-booking,.button-primary,.button-light,.mobile-booking{box-sizing:border-box;min-height:var(--button-min-height);padding:var(--button-block-padding) var(--button-inline-padding);display:inline-flex;align-items:center;justify-content:center;gap:0;text-align:center;line-height:1.2}
+.mobile-booking{left:12px;right:12px;padding-inline:var(--button-inline-padding)}
+@media(max-width:760px){.header-booking,.button-primary,.button-light,.mobile-booking{min-height:48px;padding:14px 20px}}

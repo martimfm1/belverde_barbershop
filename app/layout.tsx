@@ -2,10 +2,10 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Cortes Belverde — Barbearia de Bairro desde 2005", template: "%s | Cortes Belverde" },
-  description: "O corte certo. A barba afiada. Barbearia do Gustavo na Amora, desde 2005. Marca o teu horário por WhatsApp.",
+  title: { default: "Cortes Belverde — Barbearia na Amora", template: "%s | Cortes Belverde" },
+  description: "Barbearia Cortes Belverde na Amora. Consulta os serviços e preços e marca por WhatsApp.",
   applicationName: "Cortes Belverde",
-  openGraph: { type: "website", locale: "pt_PT", siteName: "Cortes Belverde", title: "Cortes Belverde — O corte certo. A barba afiada.", description: "Barbearia de bairro na Amora, desde 2005." },
+  openGraph: { type: "website", locale: "pt_PT", siteName: "Cortes Belverde", title: "Cortes Belverde — Barbearia na Amora", description: "Cortes de cabelo e barba na Amora." },
   robots: { index: true, follow: true },
 };
 
@@ -15,9 +15,8 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "BarberShop",
   name: "Cortes Belverde",
-  description: "Barbearia de bairro na Amora, desde 2005.",
+  description: "Cortes de cabelo e barba na Amora.",
   telephone: "+351937069424",
-  foundingDate: "2005",
   address: { "@type": "PostalAddress", streetAddress: "Praceta Gladíolos 6", postalCode: "2845-486", addressLocality: "Amora", addressCountry: "PT" },
   openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], opens: "09:00", closes: "19:00" }],
   priceRange: "€€",

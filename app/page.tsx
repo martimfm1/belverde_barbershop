@@ -37,7 +37,7 @@ export default function Home() {
     <section className="services section-shell" id="servicos">
       <div className="section-heading" data-reveal="up"><div><p className="eyebrow">01 / SERVIÇOS</p><h2>Serviços<br/><span>e preços.</span></h2></div><p>Escolhe o que precisas. Se tiveres dúvidas sobre um serviço, fala diretamente com o Gustavo.</p></div>
       <div className="service-table">{services.map((service) => <article className="service-row" data-reveal="up" key={service.name}><span className="service-group">{service.group}</span><div className="service-details"><h3>{service.name}</h3><p>{service.description}</p></div><strong className="service-price">{service.price}</strong></article>)}</div>
-      <p className="service-footnote">Tens dúvidas sobre algum serviço? <a href={whatsapp} target="_blank" rel="noreferrer">Fala com o Gustavo</a></p>
+      <p className="service-footnote">Não consegues concluir a marcação online? <a href={whatsapp} target="_blank" rel="noreferrer">Pede ajuda pelo WhatsApp</a></p>
     </section>
     <section className="about" id="barbearia"><div className="about-inner" data-reveal="up"><p className="eyebrow">02 / A BARBEARIA</p><div className="about-content"><h2>A barbearia.</h2><div className="about-copy"><p className="about-lead">Cortes Belverde</p><p>O Gustavo recebe-te na barbearia, na Amora, para cortes de cabelo e cuidados de barba.</p><span className="about-signature">Gustavo <small>— barbeiro</small></span></div></div></div></section>
     <section className="visit section-shell" id="visita">
